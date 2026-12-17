@@ -1990,3 +1990,12 @@
   background-color: #FFFFFF !important;
   background-image: none !important;
 }
+
+
+/* Footer action buttons use white text on the original navy footer. */
+.bzead-home-theme footer[data-app-footer="true"] button {
+  color: #FFFFFF !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] button:hover {
+  color: #fbbf24 !important;
+}
