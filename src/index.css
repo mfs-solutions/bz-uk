@@ -1982,3 +1982,11 @@
 .bzead-home-theme footer[data-app-footer="true"] [class*="border-blue-"] {
   border-color: #1d4ed8 !important;
 }
+
+
+/* Ensure the homepage shell wins over the generic transparent min-height rule.
+   This keeps the hero, welcome panel spacing, and product content on pure white. */
+.min-h-screen.bg-white.bzead-home-theme {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+}
