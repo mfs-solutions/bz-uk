@@ -1768,3 +1768,152 @@
     animation: slideIn 0.25s ease-out;
   }
 }
+
+
+/* BZEAD homepage white / red storefront theme.
+   Scoped to the homepage only; the existing logo image/assets are untouched. */
+.bzead-home-theme {
+  --bzead-red: #E60000;
+  --bzead-ink: #111111;
+  --bzead-muted: #333333;
+  --bzead-border: #E5E7EB;
+  --bzead-soft-red: #F5B5B5;
+  background: #FFFFFF !important;
+  color: var(--bzead-ink);
+}
+
+/* Main storefront header and search area */
+.bzead-home-theme > header.sticky {
+  background: #FFFFFF !important;
+  color: var(--bzead-ink) !important;
+  border-bottom: 1px solid var(--bzead-border);
+  box-shadow: 0 2px 8px rgba(17, 17, 17, 0.05) !important;
+}
+.bzead-home-theme > header.sticky .text-white,
+.bzead-home-theme > header.sticky [class*="text-gray-"],
+.bzead-home-theme > header.sticky [class*="text-slate-"] {
+  color: var(--bzead-ink) !important;
+}
+.bzead-home-theme > header.sticky [class*="text-amber-"],
+.bzead-home-theme > header.sticky [class*="text-\[#D4AF37\]"] {
+  color: var(--bzead-red) !important;
+}
+.bzead-home-theme > header.sticky input,
+.bzead-home-theme > header.sticky select {
+  border-color: var(--bzead-border) !important;
+}
+.bzead-home-theme > header.sticky button:hover,
+.bzead-home-theme > header.sticky a:hover {
+  color: var(--bzead-red) !important;
+}
+
+/* Category navigation: clean white bar with red active/primary actions */
+.bzead-home-theme nav.bg-\[\#1e293b\],
+.bzead-home-theme .md\:hidden.bg-\[\#1e293b\] {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid var(--bzead-border);
+}
+.bzead-home-theme nav.bg-\[\#1e293b\] .text-white,
+.bzead-home-theme nav.bg-\[\#1e293b\] [class*="text-gray-"],
+.bzead-home-theme .md\:hidden.bg-\[\#1e293b\] .text-white,
+.bzead-home-theme .md\:hidden.bg-\[\#1e293b\] [class*="text-gray-"] {
+  color: var(--bzead-ink) !important;
+}
+.bzead-home-theme nav.bg-\[\#1e293b\] > div > div > button:first-child,
+.bzead-home-theme .md\:hidden.bg-\[\#1e293b\] button:first-child {
+  background: var(--bzead-red) !important;
+  color: #FFFFFF !important;
+}
+.bzead-home-theme nav.bg-\[\#1e293b\] button:hover,
+.bzead-home-theme .md\:hidden.bg-\[\#1e293b\] button:hover {
+  background: #FFF1F1 !important;
+  color: var(--bzead-red) !important;
+}
+.bzead-home-theme nav.bg-\[\#1e293b\] .bg-white\/15 {
+  background: #FEE2E2 !important;
+  color: var(--bzead-red) !important;
+}
+
+/* Homepage section links, category shortcuts and cards */
+.bzead-home-theme h1,
+.bzead-home-theme h2,
+.bzead-home-theme h3 {
+  color: var(--bzead-ink);
+}
+.bzead-home-theme a.text-amber-600,
+.bzead-home-theme a.hover\:text-amber-700:hover {
+  color: var(--bzead-red) !important;
+}
+.bzead-home-theme .category-grid > a > div {
+  background: #FFFFFF !important;
+  border-color: var(--bzead-border) !important;
+  box-shadow: 0 2px 8px rgba(17, 17, 17, 0.06) !important;
+}
+.bzead-home-theme .category-grid > a:hover > div {
+  border-color: var(--bzead-soft-red) !important;
+  box-shadow: 0 6px 16px rgba(230, 0, 0, 0.10) !important;
+}
+.bzead-home-theme .category-grid > a > p {
+  color: var(--bzead-ink) !important;
+}
+.bzead-home-theme .border-gray-100,
+.bzead-home-theme .border-gray-200,
+.bzead-home-theme .border-slate-200 {
+  border-color: var(--bzead-border) !important;
+}
+
+/* Replace the old amber / orange / blue homepage accents with BZEAD red */
+.bzead-home-theme [class*="bg-amber-"],
+.bzead-home-theme [class*="bg-orange-"] {
+  background-color: var(--bzead-red) !important;
+}
+.bzead-home-theme [class*="hover\\:bg-amber-"]:hover,
+.bzead-home-theme [class*="hover\\:bg-orange-"]:hover {
+  background-color: #C90000 !important;
+}
+.bzead-home-theme a.bg-blue-600,
+.bzead-home-theme button.bg-blue-600 {
+  background: var(--bzead-red) !important;
+  color: #FFFFFF !important;
+}
+.bzead-home-theme a.bg-blue-600:hover,
+.bzead-home-theme button.bg-blue-600:hover {
+  background: #C90000 !important;
+}
+.bzead-home-theme [style*="#004aad"] {
+  color: var(--bzead-red) !important;
+}
+
+/* Seller call-to-action */
+.bzead-home-theme .bg-gradient-to-r.from-amber-50 {
+  background: linear-gradient(110deg, #FFFFFF 0%, #FFF5F5 100%) !important;
+  border-top: 1px solid var(--bzead-border);
+  border-bottom: 1px solid var(--bzead-border);
+}
+.bzead-home-theme .bg-gradient-to-r.from-amber-50 h2 {
+  color: var(--bzead-ink) !important;
+}
+.bzead-home-theme .bg-gradient-to-r.from-amber-50 p {
+  color: var(--bzead-muted) !important;
+}
+
+/* Footer */
+.bzead-home-theme footer[data-app-footer="true"] {
+  background: #FFFFFF !important;
+  color: var(--bzead-ink) !important;
+  border-top: 1px solid var(--bzead-border);
+}
+.bzead-home-theme footer[data-app-footer="true"] .text-white,
+.bzead-home-theme footer[data-app-footer="true"] [class*="text-gray-"] {
+  color: var(--bzead-muted) !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] [class*="text-amber-"] {
+  color: var(--bzead-red) !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] [class*="border-blue-"] {
+  border-color: var(--bzead-border) !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] a:hover,
+.bzead-home-theme footer[data-app-footer="true"] button:hover {
+  color: var(--bzead-red) !important;
+}
