@@ -1999,3 +1999,34 @@
 .bzead-home-theme footer[data-app-footer="true"] button:hover {
   color: #fbbf24 !important;
 }
+
+
+/* Header action controls: red buttons must always have white foregrounds.
+   Keep icon-only wishlist/cart controls white rather than filling them red. */
+.bzead-home-theme > header.sticky button.bg-amber-500,
+.bzead-home-theme > header.sticky button[class*="bg-[#D4AF37]"] {
+  background-color: #E60000 !important;
+  color: #FFFFFF !important;
+}
+.bzead-home-theme > header.sticky button.bg-amber-500 *,
+.bzead-home-theme > header.sticky button[class*="bg-[#D4AF37]"] * {
+  color: #FFFFFF !important;
+}
+.bzead-home-theme > header.sticky button[class*="hover:bg-amber-"] {
+  background-color: transparent !important;
+}
+.bzead-home-theme > header.sticky button[class*="hover:bg-amber-"] svg {
+  color: #E60000 !important;
+}
+.bzead-home-theme > header.sticky button.bg-amber-500:hover,
+.bzead-home-theme > header.sticky button[class*="bg-[#D4AF37]"]:hover {
+  background-color: #C90000 !important;
+  color: #FFFFFF !important;
+}
+.bzead-home-theme > header.sticky button.bg-amber-500:hover *,
+.bzead-home-theme > header.sticky button[class*="bg-[#D4AF37]"]:hover * {
+  color: #FFFFFF !important;
+}
+.bzead-home-theme > header.sticky a[href="https://www.bzead.com/seller"] {
+  color: #E60000 !important;
+}
