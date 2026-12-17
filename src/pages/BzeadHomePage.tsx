@@ -404,7 +404,7 @@ export const BzeadHomePage: React.FC = () => {
   return (
     // overflow-x-clip (not -hidden) prevents this wrapper from becoming a scroll container,
     // which would otherwise demote the sticky <Header> inside it (sticky needs a non-scrolling ancestor).
-    <div className="min-h-screen bg-white pb-16 md:pb-0 overflow-x-clip">
+    <div className="bzead-home-theme min-h-screen bg-white pb-16 md:pb-0 overflow-x-clip">
       <StorefrontHeader enableLocationAutoDetect onLocationDetected={handleLocationDetected} />
 
       {/* Categories Mega Menu */}
