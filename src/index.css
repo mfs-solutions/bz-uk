@@ -1917,3 +1917,68 @@
 .bzead-home-theme footer[data-app-footer="true"] button:hover {
   color: var(--bzead-red) !important;
 }
+
+
+/* Homepage correction: white content surfaces, original dark footer retained. */
+.bzead-home-theme {
+  background: #FFFFFF !important;
+  background-image: none !important;
+}
+
+/* Search strip */
+.bzead-home-theme > div.bg-gray-50.border-b {
+  background: #FFFFFF !important;
+  border-color: #E5E7EB !important;
+}
+
+/* Hero carousel frame and loading placeholder */
+.bzead-home-theme section .bg-\[\#1e293b\] {
+  background: #FFFFFF !important;
+}
+.bzead-home-theme section .relative.overflow-hidden.rounded-2xl {
+  background: #FFFFFF !important;
+}
+
+/* Category and product areas stay pure white */
+.bzead-home-theme > div[style*="margin-top"] {
+  background: #FFFFFF !important;
+}
+.bzead-home-theme .category-grid,
+.bzead-home-theme .category-grid > a {
+  background: #FFFFFF !important;
+}
+.bzead-home-theme > div.py-6,
+.bzead-home-theme > div.py-6 > div,
+.bzead-home-theme .py-6 {
+  background-color: #FFFFFF !important;
+}
+.bzead-home-theme .category-grid > a > div {
+  background: #FFFFFF !important;
+}
+
+/* Product cards retain white surfaces and neutral borders */
+.bzead-home-theme a.group.block,
+.bzead-home-theme .group.cursor-pointer {
+  background: #FFFFFF !important;
+  border-color: #E5E7EB !important;
+}
+
+/* Restore the footer's original navy background and white/gold styling. */
+.bzead-home-theme footer[data-app-footer="true"] {
+  background: #1e293b !important;
+  color: #FFFFFF !important;
+  border-top: 0 !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] .text-white {
+  color: #FFFFFF !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] [class*="text-amber-"] {
+  color: #fbbf24 !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] a:hover,
+.bzead-home-theme footer[data-app-footer="true"] button:hover {
+  color: #fbbf24 !important;
+}
+.bzead-home-theme footer[data-app-footer="true"] [class*="border-blue-"] {
+  border-color: #1d4ed8 !important;
+}
