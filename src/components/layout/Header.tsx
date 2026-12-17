@@ -307,7 +307,7 @@ export const Header: React.FC<HeaderProps> = ({
   const settingsPath = getSettingsPath();
 
   return (
-    <header className="sticky top-0 z-[80] bg-[#1e293b] shadow-md relative">
+    <header className="bzead-store-header sticky top-0 z-[80] bg-white shadow-sm relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -369,7 +369,7 @@ export const Header: React.FC<HeaderProps> = ({
             <a
               href="https://www.bzead.com/seller"
               onClick={handleBecomeSellerClick}
-              className="text-sm font-medium text-white hover:text-amber-300 transition-all duration-300"
+              className="text-sm font-medium text-[#E60000] hover:text-[#C90000] transition-all duration-300"
             >
               Become a Seller
             </a>
@@ -429,7 +429,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <button
                   onMouseEnter={() => setShowProfileDropdown(true)}
                   onClick={() => setShowProfileDropdown(!showProfileDropdown)}
-                  className="flex items-center space-x-2 px-4 py-2 rounded-lg transition-all duration-300 bg-[#D4AF37] hover:bg-[#be9a2c]"
+                  className="flex items-center space-x-2 px-4 py-2 rounded-lg transition-all duration-300 !bg-[#E60000] !text-white hover:!bg-[#C90000] whitespace-nowrap"
                   disabled={navigationLoading}
                 >
                   {navigationLoading && loadingLink?.startsWith('/') ? (
@@ -543,7 +543,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <button
                   onMouseEnter={() => setShowLoginDropdown(true)}
                   onClick={() => navigate('/login')}
-                  className="bg-amber-500 text-white font-semibold px-6 py-2 rounded-lg hover:bg-amber-600 transition-all duration-300 text-sm shadow-sm"
+                  className="bzead-header-login-btn !inline-flex !items-center !justify-center !bg-[#E60000] !text-white font-semibold px-6 py-2 rounded-lg hover:!bg-[#C90000] transition-all duration-300 text-sm shadow-sm whitespace-nowrap"
                 >
                   Login
                 </button>
