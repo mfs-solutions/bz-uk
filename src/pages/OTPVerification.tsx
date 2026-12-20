@@ -291,7 +291,7 @@ const OTPVerification: React.FC = () => {
 
   return (
     <>
-      {isNativePlatform && <Header />}
+      <Header />
       <MobileNav />
       <div className={shellClass}>
       {toast && <AuthToast type={toast.type} message={toast.message} />}
