@@ -309,14 +309,14 @@ export const Header: React.FC<HeaderProps> = ({
   return (
     <header className="bzead-store-header sticky top-0 z-[80] bg-white shadow-sm relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-14">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
             {!logoLoadError ? (
               <img 
                 src="https://res.cloudinary.com/ditsmq3r6/image/upload/v1797529839/bzead-logo-black-text_1_en3mm8.webp" 
                 alt="BZEAD" 
-                className="h-10 w-auto object-contain"
+                className="h-8 w-auto object-contain"
                 onError={() => setLogoLoadError(true)}
               />
             ) : (
