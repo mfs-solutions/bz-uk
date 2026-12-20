@@ -116,7 +116,7 @@ const NewPassword: React.FC = () => {
   if (success) {
     return (
       <>
-        {isNativePlatform && <Header />}
+        <Header />
         <MobileNav />
         <div className={shellClass}>
         <div className="auth-card text-center">
@@ -141,7 +141,7 @@ const NewPassword: React.FC = () => {
 
   return (
     <>
-      {isNativePlatform && <Header />}
+      <Header />
       <MobileNav />
       <div className={shellClass}>
       <div className="auth-card">
