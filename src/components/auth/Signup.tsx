@@ -6,7 +6,6 @@ import { Mail, Lock, User, AlertCircle, Eye, EyeOff, Globe, ChevronDown, ArrowLe
 import { validateEmail, validatePassword, validateFullName } from '../../utils/validation';
 import { AuthToast } from '../common/AuthToast';
 import { isNativePlatform } from '../../mobile/nativePlatform';
-import { Header } from '../layout/Header';
 import { MobileNav } from '../layout/MobileNav';
 import { AuthCardHeader } from './AuthCardHeader';
 import { BuyerAuthLayout } from './BuyerAuthLayout';
@@ -183,7 +182,6 @@ export const Signup: React.FC<SignupProps> = ({ role = 'user' }) => {
 
   return (
     <>
-      {isNativePlatform && <Header />}
       <BuyerAuthLayout pageTitle="Create account">
       {toast && <AuthToast type={toast.type} message={toast.message} />}
       <div className="auth-card auth-card--buyer">
