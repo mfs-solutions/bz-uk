@@ -1,8 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { isNativePlatform } from '../../mobile/nativePlatform';
-
-const BUYER_AUTH_HEADER_LOGO_SRC = '/images/logo/logo.png';
+import { Header } from '../layout/Header';
 
 interface BuyerAuthLayoutProps {
   pageTitle: string;
@@ -20,11 +19,7 @@ export const BuyerAuthLayout: React.FC<BuyerAuthLayoutProps> = ({ pageTitle, chi
       minHeight: '0',
     } : undefined}
   >
-    <header className="buyer-auth-nav">
-      <Link to="/" aria-label="BZEAD home">
-        <img src={BUYER_AUTH_HEADER_LOGO_SRC} alt="BZEAD" />
-      </Link>
-    </header>
+    <Header />
     <main
       className="buyer-auth-main"
       style={isNativePlatform ? {
