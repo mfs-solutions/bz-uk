@@ -314,7 +314,7 @@ export const Header: React.FC<HeaderProps> = ({
           <Link to="/" className="flex items-center space-x-2">
             {!logoLoadError ? (
               <img 
-                src="https://res.cloudinary.com/ditsmq3r6/image/upload/v1793773017/logo_5_iaowjo.png" 
+                src="https://res.cloudinary.com/ditsmq3r6/image/upload/v1797529839/bzead-logo-black-text_1_en3mm8.webp" 
                 alt="BZEAD" 
                 className="h-10 w-auto object-contain"
                 onError={() => setLogoLoadError(true)}
