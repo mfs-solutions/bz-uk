@@ -294,16 +294,6 @@ export const MegaMenu: React.FC = () => {
               {/* Level: departments inside a main category */}
               {mobileDrill && !mobileDept && (
                 <>
-                  {/* "See all" link */}
-                  <li>
-                    <Link
-                      to={`/category/${mobileDrill.slug}`}
-                      className="block px-4 py-3 text-sm font-semibold text-amber-600 hover:bg-amber-50"
-                      onClick={closeMobile}
-                    >
-                      See all in {mobileDrill.name}
-                    </Link>
-                  </li>
                   {mobileDrill.children?.map((dept) => (
                     <li key={dept.id}>
                       {dept.children && dept.children.length > 0 ? (
@@ -331,15 +321,6 @@ export const MegaMenu: React.FC = () => {
               {/* Level: subcategories inside a department */}
               {mobileDept && (
                 <>
-                  <li>
-                    <Link
-                      to={`/category/${mobileDept.slug}`}
-                      className="block px-4 py-3 text-sm font-semibold text-amber-600 hover:bg-amber-50"
-                      onClick={closeMobile}
-                    >
-                      See all in {mobileDept.name}
-                    </Link>
-                  </li>
                   {mobileDept.children?.map((sub) => (
                     <li key={sub.id}>
                       <Link
