@@ -2030,3 +2030,9 @@
 .bzead-home-theme > header.sticky a[href="https://www.bzead.com/seller"] {
   color: #E60000 !important;
 }
+
+
+/* Footer typography only: keep every footer text element white. */
+footer[data-app-footer="true"] :is(p, a, button, span, h1, h2, h3, h4, h5, h6, li) {
+  color: #FFFFFF !important;
+}
