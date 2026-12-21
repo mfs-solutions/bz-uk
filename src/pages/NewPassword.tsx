@@ -7,7 +7,6 @@ import { AuthBrandMark } from '../components/auth/AuthBrandMark';
 import { AuthCardHeader } from '../components/auth/AuthCardHeader';
 import { Header } from '../components/layout/Header';
 import { MobileNav } from '../components/layout/MobileNav';
-import { isNativePlatform } from '../mobile/nativePlatform';
 
 const NewPassword: React.FC = () => {
   const location = useLocation();
