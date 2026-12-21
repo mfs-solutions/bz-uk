@@ -1125,7 +1125,7 @@ const ProductDetailsPage: React.FC = () => {
                   }
                 }}
                 disabled={!inStock || addingToCart || publicUnitPrice == null || (requiresSizeSelection && !selectedSize) || (requiresColorSelection && !selectedColor)}
-                className="h-9 min-w-0 px-1.5 bg-[#374151] disabled:opacity-40 text-white font-semibold rounded-md transition-all flex items-center justify-center gap-1 text-[10px] whitespace-nowrap hover:bg-[#1f2937] active:scale-[0.98] border border-[#4b5563]"
+                className="h-9 min-w-0 px-1.5 bg-[#2563EB] disabled:opacity-40 text-white font-semibold rounded-md transition-all flex items-center justify-center gap-1 text-[10px] whitespace-nowrap hover:bg-[#1D4ED8] active:scale-[0.98] border border-[#2563EB]"
               >
                 {addingToCart ? <Loader2 size={15} className="animate-spin shrink-0" /> : <ShoppingCart size={15} className="shrink-0" />}
                 <span className="truncate">{addingToCart ? 'Adding...' : 'Add To Cart'}</span>
