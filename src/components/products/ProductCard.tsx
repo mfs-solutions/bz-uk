@@ -216,7 +216,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
                 ? 'bg-green-100 text-green-700 border border-green-300 rounded-lg cursor-default'
                 : !hasDisplayPrice || purchaseFlow.isResolvingAddToCart
                 ? 'bg-gray-100 text-gray-500 border border-gray-200 rounded-lg cursor-not-allowed'
-                : 'btn-primary'
+                : 'bg-[#2563EB] text-white hover:bg-[#1D4ED8] border border-[#2563EB]'
             }`}
           >
             {alreadyInCart ? (
