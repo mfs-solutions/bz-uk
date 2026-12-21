@@ -282,7 +282,7 @@ export const ProductVariantDialog: React.FC<ProductVariantDialogProps> = ({
               type="button"
               onClick={() => { void handleAddToCart(); }}
               disabled={!canAddToCart}
-              className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-black disabled:cursor-not-allowed disabled:bg-gray-300"
+              className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-[#2563EB] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1D4ED8] disabled:cursor-not-allowed disabled:bg-gray-300"
             >
               {adding ? <Loader2 size={18} className="animate-spin" /> : <ShoppingCart size={18} />}
               <span>{adding ? 'Adding...' : 'Add to Cart'}</span>
