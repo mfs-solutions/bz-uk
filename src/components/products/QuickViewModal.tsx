@@ -167,7 +167,7 @@ export const QuickViewModal: React.FC<Props> = ({
                     ? 'bg-green-100 text-green-700 border border-green-300 cursor-default'
                     : !hasDisplayPrice || purchaseFlow.isResolvingAddToCart
                     ? 'bg-gray-100 text-gray-500 border border-gray-200 cursor-not-allowed'
-                    : 'btn-primary'
+                    : 'bg-[#2563EB] text-white hover:bg-[#1D4ED8] border border-[#2563EB]'
                 }`}
               >
                 {alreadyInCart ? (
