@@ -5,7 +5,6 @@ import { useAuth } from '../../contexts/AuthContext';
 import { validateEmail } from '../../utils/validation';
 import { AuthCardHeader } from '../../components/auth/AuthCardHeader';
 import { MobileNav } from '../../components/layout/MobileNav';
-import { isNativePlatform } from '../../mobile/nativePlatform';
 import { BuyerAuthLayout } from '../../components/auth/BuyerAuthLayout';
 
 const ForgotPassword: React.FC = () => {
