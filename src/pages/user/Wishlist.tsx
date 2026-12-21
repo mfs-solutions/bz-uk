@@ -238,7 +238,7 @@ export const WishlistPage: React.FC = () => {
                       type="button"
                       onClick={() => handleAddToCart(product)}
                       disabled={removingId === product.id}
-                      className="mt-auto pt-0 w-full bg-[#6D28D9] text-white text-sm px-3 py-2 rounded-xl font-semibold hover:bg-[#5b21b6] transition-colors disabled:opacity-50 flex items-center justify-center gap-2"
+                      className="mt-auto pt-0 w-full bg-[#2563EB] text-white text-sm px-3 py-2 rounded-xl font-semibold hover:bg-[#1D4ED8] transition-colors disabled:opacity-50 flex items-center justify-center gap-2"
                     >
                       <ShoppingCart className="h-4 w-4" />
                       {outOfStock ? 'View product' : 'Add to cart'}
