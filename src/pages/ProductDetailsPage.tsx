@@ -616,7 +616,7 @@ const ProductDetailsPage: React.FC = () => {
           <div className="w-7 h-7 rounded-full bg-white border border-gray-300 flex items-center justify-center text-[#7b5a00]"><Package size={13} /></div>
           <div>
             <p className="text-[12px] text-[#111111] font-semibold font-[Arial,sans-serif] leading-4">Free Shipping</p>
-            <p className="text-[10px] text-[#666666] font-[Arial,sans-serif] leading-4">Free shipping for order above $100</p>
+            <p className="text-[10px] text-[#666666] font-[Arial,sans-serif] leading-4">Free Shipping for all orders</p>
           </div>
         </div>
         <div className="flex items-center gap-2.5 px-2 py-2 md:border-r border-gray-300">
