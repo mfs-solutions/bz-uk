@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { isNativePlatform } from '../../mobile/nativePlatform';
 import { Header } from '../layout/Header';
 
