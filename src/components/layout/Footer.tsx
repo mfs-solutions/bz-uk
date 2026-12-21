@@ -42,7 +42,7 @@ const FooterImpl: React.FC = () => {
                 onError={() => setLogoLoadError(true)}
               />
             ) : (
-              <div className="text-2xl font-bold tracking-wide text-amber-400 mb-4">BZEAD</div>
+              <div className="text-2xl font-bold tracking-wide !text-white mb-4">BZEAD</div>
             )}
             <p className="text-white text-sm mb-4">
               A premium global marketplace platform with a clean, modern design — supporting global commerce for buyers and sellers worldwide.
@@ -53,7 +53,7 @@ const FooterImpl: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="BZEAD Facebook"
-                className="text-white hover:text-amber-400 transition-colors"
+                className="text-white hover:!text-white transition-colors"
               >
                 <Facebook className="h-5 w-5" />
               </a>
@@ -62,7 +62,7 @@ const FooterImpl: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="BZEAD Instagram"
-                className="text-white hover:text-amber-400 transition-colors"
+                className="text-white hover:!text-white transition-colors"
               >
                 <Instagram className="h-5 w-5" />
               </a>
@@ -71,39 +71,39 @@ const FooterImpl: React.FC = () => {
 
           {/* Legal Links */}
           <div>
-            <h4 className="text-amber-400 font-semibold mb-4">Legal</h4>
+            <h4 className="!text-white font-semibold mb-4">Legal</h4>
             <ul className="space-y-2">
               <li>
-                <button onClick={() => handleLegalNavigate('/privacy-policy')} disabled={legalLoadingPath !== null} className="text-white hover:text-amber-400 transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
+                <button onClick={() => handleLegalNavigate('/privacy-policy')} disabled={legalLoadingPath !== null} className="text-white hover:!text-white transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
                   {legalLoadingPath === '/privacy-policy' && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   Privacy Policy
                 </button>
               </li>
               <li>
-                <Link to="/deleteaccount" className="text-white hover:text-amber-400 transition-colors text-sm">
+                <Link to="/deleteaccount" className="text-white hover:!text-white transition-colors text-sm">
                   Delete Account Policy
                 </Link>
               </li>
               <li>
-                <button onClick={() => handleLegalNavigate('/terms-of-service')} disabled={legalLoadingPath !== null} className="text-white hover:text-amber-400 transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
+                <button onClick={() => handleLegalNavigate('/terms-of-service')} disabled={legalLoadingPath !== null} className="text-white hover:!text-white transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
                   {legalLoadingPath === '/terms-of-service' && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   Terms of Service
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLegalNavigate('/shipping-policy')} disabled={legalLoadingPath !== null} className="text-white hover:text-amber-400 transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
+                <button onClick={() => handleLegalNavigate('/shipping-policy')} disabled={legalLoadingPath !== null} className="text-white hover:!text-white transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
                   {legalLoadingPath === '/shipping-policy' && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   Shipping Policy
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLegalNavigate('/refund-policy')} disabled={legalLoadingPath !== null} className="text-white hover:text-amber-400 transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
+                <button onClick={() => handleLegalNavigate('/refund-policy')} disabled={legalLoadingPath !== null} className="text-white hover:!text-white transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
                   {legalLoadingPath === '/refund-policy' && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   Refund Policy
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLegalNavigate('/terms-and-conditions')} disabled={legalLoadingPath !== null} className="text-white hover:text-amber-400 transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
+                <button onClick={() => handleLegalNavigate('/terms-and-conditions')} disabled={legalLoadingPath !== null} className="text-white hover:!text-white transition-colors text-sm disabled:opacity-60 flex items-center gap-2">
                   {legalLoadingPath === '/terms-and-conditions' && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   Terms &amp; Conditions
                 </button>
@@ -113,21 +113,21 @@ const FooterImpl: React.FC = () => {
 
           {/* Business Links */}
           <div>
-            <h4 className="text-amber-400 font-semibold mb-4">Business</h4>
+            <h4 className="!text-white font-semibold mb-4">Business</h4>
             <ul className="space-y-2">
               <li>
-                <a href="https://www.bzead.com/seller" className="text-white hover:text-amber-400 transition-colors text-sm">
+                <a href="https://www.bzead.com/seller" className="text-white hover:!text-white transition-colors text-sm">
                   Become a Seller
                 </a>
               </li>
 
               <li>
-                <Link to="/about" className="text-white hover:text-amber-400 transition-colors text-sm">
+                <Link to="/about" className="text-white hover:!text-white transition-colors text-sm">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="text-white hover:text-amber-400 transition-colors text-sm">
+                <Link to="/contact" className="text-white hover:!text-white transition-colors text-sm">
                   Contact Us
                 </Link>
               </li>
@@ -146,7 +146,7 @@ const FooterImpl: React.FC = () => {
 
           {/* Contact Info */}
           <div>
-            <h4 className="text-amber-400 font-semibold mb-4">Contact Us</h4>
+            <h4 className="!text-white font-semibold mb-4">Contact Us</h4>
             <ul className="space-y-3">
               <li className="flex items-start space-x-2">
                 <MapPin className="h-5 w-5 text-white flex-shrink-0 mt-0.5" />
@@ -157,13 +157,13 @@ const FooterImpl: React.FC = () => {
               </li>
               <li className="flex items-center space-x-2">
                 <Phone className="h-5 w-5 text-white" />
-                <a href="tel:+447555394997" className="text-white hover:text-amber-400 transition-colors text-sm">
+                <a href="tel:+447555394997" className="text-white hover:!text-white transition-colors text-sm">
                   +44 7555394997
                 </a>
               </li>
               <li className="flex items-center space-x-2">
                 <Mail className="h-5 w-5 text-white" />
-                <a href="mailto:support@bzead.com" className="text-white hover:text-amber-400 transition-colors text-sm">
+                <a href="mailto:support@bzead.com" className="text-white hover:!text-white transition-colors text-sm">
                   support@bzead.com
                 </a>
               </li>
@@ -238,7 +238,7 @@ const FooterImpl: React.FC = () => {
               </div>
             </div>
             <p className="text-white/70 text-xs">
-              Secured Payments powered by <span className="text-amber-400 font-medium">STRIPE</span> — 256-bit SSL encryption Payment Solution
+              Secured Payments powered by <span className="!text-white font-medium">STRIPE</span> — 256-bit SSL encryption Payment Solution
             </p>
           </div>
         </div>
